@@ -31,3 +31,7 @@
     Write the location where you saved your script.  
     eg. `"/Users/alex/Documents/PrusaSlicer_JPEG_Preview.py";`
 5. Slice and save the gcode file to your SD card as usual.
+  
+# Troubleshooting
+### I'm on Windows and I can't find where Python.exe is located
+Run `python -c "import os, sys; print(os.path.dirname(sys.executable))"` on the command line and it will show you the folder
