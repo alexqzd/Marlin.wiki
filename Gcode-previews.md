@@ -1,0 +1,22 @@
+# Prerequisites
+* Python
+* Cura or PrusaSlicer
+* Alex's Firmware v1.3.5.1
+* Slicer Post-processing script
+  
+# Instructions for Cura
+1. Save the script named Cura_JPEG_Preview.py to your computer.
+2. Open Cura.
+3. Click Help -> Show Configuration Folder.
+4. Move `Cura_JPEG_Preview.py` to the scripts folder inside Cura Configuration Folder.
+5. Restart Cura.
+6. Click on Extensions -> Post Processing -> Modify G-code.
+7. Click "Add a script", then select "Create JPEG preview" from the list.
+8. Click Close.
+9. Slice and save the gcode file to your SD card as usual.
+# Instructions for PrusaSlicer
+1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer.
+2. Open PrusaSlicer
+3. Go to Printer Settings -> General -> Firmware -> G-code thumbnails and write `50x50, 217x217`
+4. Go to Print Settings - Output options - Post-processing scripts and write:  
+    Windows: 
