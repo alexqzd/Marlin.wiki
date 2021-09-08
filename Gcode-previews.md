@@ -1,5 +1,5 @@
 # Prerequisites
-* Python
+* [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
 * Alex's Firmware v1.3.5.1
 * Slicer Post-processing script
@@ -14,15 +14,17 @@
 7. Click "Add a script", then select "Create JPEG preview" from the list.
 8. Click Close.
 9. Slice and save the gcode file to your SD card as usual.
+  
 # Instructions for PrusaSlicer
 1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer.
-2. Open PrusaSlicer
-3. Go to Printer Settings -> General -> Firmware -> G-code thumbnails and write `50x50, 217x217`
+2. Open PrusaSlicer.
+3. Go to Printer Settings -> General -> Firmware -> G-code thumbnails and write `50x50, 217x217`.
 4. Go to Print Settings -> Output options -> Post-processing:  
-    4a. Windows: 
-    Write the location where you installed Python.exe and the location where you saved your script.
-    eg. "C:\Users\Alex\AppData\Local\Programs\Python\Python39\Python.exe" "C:\Users\Alex\Documents\PrusaSlicer_JPEG_Preview.py";
+    4a. Windows:  
+    Write the location where you installed Python.exe and the location where you saved your script.  
+    eg. `"C:\Users\Alex\AppData\Local\Programs\Python\Python39\Python.exe" "C:\Users\Alex\Documents\PrusaSlicer_JPEG_Preview.py";`
   
-    4b. macOS/Linux:
-    Write python and the location where you saved your script.
-    eg. python 
+    4b. macOS/Linux:  
+    Write the location where you saved your script.  
+    eg. `"/Users/alex/Documents/PrusaSlicer_JPEG_Preview.py";`
+5. Slice and save the gcode file to your SD card as usual.
