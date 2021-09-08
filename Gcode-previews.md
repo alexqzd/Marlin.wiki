@@ -18,5 +18,11 @@
 1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer.
 2. Open PrusaSlicer
 3. Go to Printer Settings -> General -> Firmware -> G-code thumbnails and write `50x50, 217x217`
-4. Go to Print Settings - Output options - Post-processing scripts and write:  
-    Windows: 
+4. Go to Print Settings -> Output options -> Post-processing:  
+    4a. Windows: 
+    Write the location where you installed Python.exe and the location where you saved your script.
+    eg. "C:\Users\Alex\AppData\Local\Programs\Python\Python39\Python.exe" "C:\Users\Alex\Documents\PrusaSlicer_JPEG_Preview.py";
+  
+    4b. macOS/Linux:
+    Write python and the location where you saved your script.
+    eg. python 
