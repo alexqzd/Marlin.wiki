@@ -1,3 +1,6 @@
+<img src="https://imgur.com/v8klVYS.png" width="200">
+<img src="https://imgur.com/45Vz8UK.png" width="200">
+  
 # Prerequisites
 * [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
