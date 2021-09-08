@@ -1,4 +1,7 @@
-JyersUI for Voxelab Aquila, more commonly known as Alex's Firmware.  
+# Welcome
+This is JyersUI for Voxelab Aquila, more commonly known as Alex's Firmware.  
 
-Compatible printers:
-Original Aquila G32
+## Supported Printers
+Alex's Firmware is compatible with both Aquila and Aquila X2 3D printers with the following boards:
+* G32/STM32
+* N32
