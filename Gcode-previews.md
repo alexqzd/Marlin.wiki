@@ -4,8 +4,8 @@
 # Prerequisites
 * [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
-* Alex's Firmware v1.3.5.1
-* Slicer Post-processing script
+* [Alex's Firmware v1.3.5.1](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.1)
+* [Slicer Post-processing script](https://github.com/alexqzd/Marlin/tree/v1.3.5.1-beta.1/Slicer%20post-processing%20scripts)
   
 # Instructions for Cura
 1. Save the script named Cura_JPEG_Preview.py to your computer.
