@@ -5,7 +5,7 @@
 * [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
 * [Alex's Firmware v1.3.5.1](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.1)
-* [Slicer Post-processing script](https://github.com/alexqzd/Marlin/tree/v1.3.5.1-beta.1/Slicer%20post-processing%20scripts)
+* [Slicer Post-processing script](https://github.com/alexqzd/Marlin/tree/Aquila-Gcode-Preview/Slicer%20post-processing%20scripts)
   
 # Instructions for Cura
 1. Save the script named Cura_JPEG_Preview.py to your computer.
@@ -19,12 +19,12 @@
 9. Slice and save the gcode file to your SD card as usual.
   
 # Instructions for PrusaSlicer
-1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer.
+1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer. **It's better to save it in a path that doesn't contain spaces.**  
 2. Open PrusaSlicer.
 3. Go to Printer Settings -> General -> Firmware -> G-code thumbnails and write `50x50, 217x217`.
 4. Go to Print Settings -> Output options -> Post-processing:  
     4a. Windows:  
-    Write the location where you installed Python.exe and the location where you saved your script.  
+    Write the location where you installed Python.exe and the location where you saved your script.
     eg. `"C:\Users\Alex\AppData\Local\Programs\Python\Python39\Python.exe" "C:\Users\Alex\Documents\PrusaSlicer_JPEG_Preview.py";`
   
     4b. macOS/Linux:  
@@ -34,4 +34,6 @@
   
 # Troubleshooting
 ### I'm on Windows and I can't find where Python.exe is located
-Run `python -c "import os, sys; print(os.path.dirname(sys.executable))"` on the command line and it will show you the folder
+Run `python -c "import os, sys; print(os.path.dirname(sys.executable))"` on the command line and it will show you the folder  
+### PrusaSlicer says Failed starting the script
+Save the script on a path that doesn't contain spaces. Try removing the quotes too.
