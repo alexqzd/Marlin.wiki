@@ -4,7 +4,7 @@
 # Prerequisites
 * [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
-* [Alex's Firmware v1.3.5.1](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.1)
+* [Alex's Firmware v1.3.5.1](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.2)
 * [Slicer Post-processing script](https://github.com/alexqzd/Marlin/tree/Aquila-Gcode-Preview/Slicer%20post-processing%20scripts)
   
 # Instructions for Cura
