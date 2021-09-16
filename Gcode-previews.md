@@ -4,7 +4,7 @@
 # Prerequisites
 * [Python](https://www.python.org/downloads/)
 * Cura or PrusaSlicer
-* [Alex's Firmware v1.3.5.1](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.2)
+* [Alex's Firmware v1.3.5.1 or later](https://github.com/alexqzd/Marlin/releases/tag/v1.3.5.1-beta.2) (No display flashing required if you are already running Alex's firmware or JyersUI)
 * [Slicer Post-processing script](https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/alexqzd/Marlin/tree/Aquila-Gcode-Preview/Slicer%20post-processing%20scripts)
   
 # Instructions for Cura
@@ -17,6 +17,7 @@
 7. Click "Add a script", then select "Create JPEG preview" from the list.
 8. Click Close.
 9. Slice and save the gcode file to your SD card as usual.
+10. Update the firmware on your printer and enable thumbnails in Control -> Visual -> Show file thumbnails
   
 # Instructions for PrusaSlicer
 1. Save the script named `PrusaSlicer_JPEG_Preview.py` to your computer. **It's better to save it in a path that doesn't contain spaces.**  
@@ -31,6 +32,7 @@
     Write the location where you saved your script.  
     eg. `"/Users/alex/Documents/PrusaSlicer_JPEG_Preview.py";`
 5. Slice and save the gcode file to your SD card as usual.
+6. Update the firmware on your printer and enable thumbnails in Control -> Visual -> Show file thumbnails
   
 # Troubleshooting
 ### I'm on Windows and I can't find where Python.exe is located
